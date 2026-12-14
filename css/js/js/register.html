@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>የአባልነት ምዝገባ | FRE HAYMANOT Sunday School</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="ethiopian-ribbon"></div>
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">
+        <div class="brand-cross">✝</div>
+        <div class="brand-text">
+          <span class="brand-am" data-i18n="brand_am">ፍሬ ሀይማኖት</span>
+          <span class="brand-en" data-i18n="brand_en">FRE HAYMANOT SUNDAY SCHOOL</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" data-i18n="nav_home">መነሻ</a></li>
+        <li><a href="index.html#about" data-i18n="nav_about">ስለ እኛ</a></li>
+        <li><a href="index.html#departments" data-i18n="nav_departments">ክፍላት</a></li>
+        <li><a href="index.html#lessons" data-i18n="nav_lessons">ትምህርተ ሃይማኖት</a></li>
+        <li><a href="index.html#events" data-i18n="nav_events">መርሐ ግብራት</a></li>
+        <li><a href="index.html#news" data-i18n="nav_news">ዜና እና ማስታወቂያ</a></li>
+        <li><a href="index.html#gallery" data-i18n="nav_gallery">ማዕከለ ስዕላት</a></li>
+        <li><a href="register.html" data-i18n="nav_register">የአባልነት ምዝገባ</a></li>
+        <li><a href="index.html#contact" data-i18n="nav_contact">ያግኙን</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="lang-btn" onclick="toggleLanguage()" data-i18n="lang_switch">English</button>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1 data-i18n="reg_page_title">የአባልነት መመዝገቢያ ቅጽ</h1>
+        <p data-i18n="reg_page_sub">የፍሬ ሀይማኖት ሰንበት ት/ቤት አባል ለመሆን ከታች ያለውን ቅጽ በትክክል ይሙሉ።</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="form-wrapper">
+          <div id="form-alert" class="alert" role="alert"></div>
+
+          <form id="registration-form" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="full_name"><span data-i18n="lbl_fullname">ሙሉ ስም (ከነአያት)</span> <span class="required-star">*</span></label>
+                <input type="text" id="full_name" name="full_name" required minlength="3" maxlength="100" />
+              </div>
+
+              <div class="form-group">
+                <label for="phone"><span data-i18n="lbl_phone">ስልክ ቁጥር</span> <span class="required-star">*</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="0911223344" required />
+              </div>
+
+              <div class="form-group">
+                <label for="email" data-i18n="lbl_email">ኢሜይል (አማራጭ)</label>
+                <input type="email" id="email" name="email" placeholder="example@domain.com" />
+              </div>
+
+              <div class="form-group">
+                <label for="gender" data-i18n="lbl_gender">ጾታ (አማራጭ)</label>
+                <select id="gender" name="gender">
+                  <option value="" data-i18n="opt_select">ይምረጡ...</option>
+                  <option value="Male" data-i18n="opt_male">ወንድ</option>
+                  <option value="Female" data-i18n="opt_female">ሴት</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="age_group"><span data-i18n="lbl_age">የዕድሜ ክልል</span> <span class="required-star">*</span></label>
+                <select id="age_group" name="age_group" required>
+                  <option value="" data-i18n="opt_select">ይምረጡ...</option>
+                  <option value="Children" data-i18n="age_children">ሕፃናት (ከ12 ዓመት በታች)</option>
+                  <option value="Youth" data-i18n="age_youth">ወጣቶች (13 - 25 ዓመት)</option>
+                  <option value="Adult" data-i18n="age_adult">ጎልማሶች (ከ25 ዓመት በላይ)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="department"><span data-i18n="lbl_dept">መሳተፍ የሚፈልጉት ክፍል</span> <span class="required-star">*</span></label>
+                <select id="department" name="department" required>
+                  <option value="" data-i18n="opt_select">ይምረጡ...</option>
+                  <option value="Choir" data-i18n="dept_choir">መዝሙር ክፍል</option>
+                  <option value="Education" data-i18n="dept_education">ትምህርት ክፍል</option>
+                  <option value="Charity" data-i18n="dept_charity">በጎ አድራጎት እና ልማት ክፍል</option>
+                  <option value="Media" data-i18n="dept_media">ሚዲያ እና ኪነ-ጥበብ ክፍል</option>
+                  <option value="Children" data-i18n="dept_children">ሕፃናት ክፍል</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="parish"><span data-i18n="lbl_parish">አጥቢያ ቤተ ክርስቲያን / ደብር</span> <span class="required-star">*</span></label>
+                <input type="text" id="parish" name="parish" required maxlength="120" />
+              </div>
+
+              <div class="form-group">
+                <label for="address" data-i18n="lbl_address">መኖሪያ አድራሻ (አማራጭ)</label>
+                <input type="text" id="address" name="address" maxlength="150" />
+              </div>
+
+              <div class="form-group full">
+                <label for="reason"><span data-i18n="lbl_reason">አባል ለመሆን የፈለጉበት ምክንያት</span> <span class="required-star">*</span></label>
+                <textarea id="reason" name="reason" rows="4" required maxlength="500"></textarea>
+              </div>
+            </div>
+
+            <div class="checkbox-row">
+              <input type="checkbox" id="consent" name="consent" required />
+              <label for="consent" style="font-weight: 400; margin: 0;" data-i18n="lbl_consent">
+                የሰንበት ትምህርት ቤቱን ደንብና ሥርዓት አክብሬ ለማገልገል ፈቃደኛ ነኝ፤ መረጃዬም ለአስተዳደራዊ አገልግሎት ብቻ እንዲውል እስማማለሁ።
+              </label>
+            </div>
+
+            <button type="submit" id="submit-btn" class="btn btn-gold" style="width: 100%;" data-i18n="btn_submit_reg">
+              ምዝገባውን አጠናቅቅ
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" data-i18n="footer_rights">
+        © 2026 ፍሬ ሀይማኖት ሰንበት ት/ቤት (FRE HAYMANOT Sunday School). መብቱ በሕግ የተጠበቀ ነው።
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
